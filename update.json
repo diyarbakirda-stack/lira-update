@@ -1,10 +1,10 @@
 {
-  "version": "1.5.8",
-  "url": "https://www.dropbox.com/scl/fi/h7gdr1jk4bjsmb00kgbcn/LiraUpdate-1.5.8.exe?rlkey=iv7mzeurae5q8gafjr7hifocu&st=wl5h3ez4&dl=1",
-  "hash": "b562b07a07353037d68b79e5c941312d3886f3a86c50f0d4a9dbee1ebc62d31c",
-  "size": 62333919,
+  "version": "1.5.10",
+  "url": "https://www.dropbox.com/scl/fi/a8alw3e2r5g1uxrn0qhaf/LiraUpdate-1.5.10.exe?rlkey=uh7jsthgtwon7p0oagqnmvxxz&st=zm3ss89g&dl=1",
+  "hash": "4cc3adda9241deeb3c89569aa1810086f80cc8be5f003f0179bebd827b779c7c",
+  "size": 65136917,
   "mandatory": false,
-  "message": "يوجد تحديث جديد للنظام (الإصدار 1.5.8)",
-  "changelog": "- تحسينات جوهرية في سرعة الإقلاع والأداء المحاسبي وإصلاحات عامة",
-  "signature": "WMTx+tgRy38uiEJiYbc4UAt1TS5SlqtVE4yePHC80r2tln0yMyFU2g0HP62OjNq9pILI+NxJcIcK0MBOr1myBw=="
+  "message": "يوجد تحديث جديد للنظام (الإصدار 1.5.10)",
+  "changelog": "- إصلاح شامل للثيم الفاتح: معالجة التباين والوضوح في الصفحات والنوافذ والجداول وصفحات دفتر الأستاذ، بتباين متوافق مع WCAG AA وطبقات أسطح متسقة.؛ - تبويبا إضافة مادة / مواد المخزن: أزرار ذهبية بحدود واضحة للنشط وغير النشط وتحجيم أفضل.؛ - تحصين نظام الثيم: حماية واجهة الألوان من الانهيار عند النداءات القديمة دون مفتاح ثيم صريح.",
+  "signature": "dqs+qpL5I4ZPFdTY7zDrZ9J3imU1+HbQmN+Qu+1uwhXG5dfvtKn8unmkQ1+pztCwFd3Q/KYEKlaWVI+uPstvAA=="
 }
