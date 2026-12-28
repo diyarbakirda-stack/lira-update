@@ -1,10 +1,10 @@
 {
-  "version": "1.5.10",
-  "url": "https://www.dropbox.com/scl/fi/a8alw3e2r5g1uxrn0qhaf/LiraUpdate-1.5.10.exe?rlkey=uh7jsthgtwon7p0oagqnmvxxz&st=zm3ss89g&dl=1",
-  "hash": "4cc3adda9241deeb3c89569aa1810086f80cc8be5f003f0179bebd827b779c7c",
-  "size": 65136917,
+  "version": "2.0.0",
+  "url": "https://www.dropbox.com/scl/fi/nck2pwebxm5x85yp3xy6j/LiraUpdate-2.0.0.exe?rlkey=o4ywycezcziqej4se7xrhun3z&st=hnqfowrs&dl=1",
+  "hash": "b29122f01e3a0905a592dc4e8faeb4304b7974f76019081a19079d49a8f76c77",
+  "size": 66281975,
   "mandatory": false,
-  "message": "يوجد تحديث جديد للنظام (الإصدار 1.5.10)",
-  "changelog": "- إصلاح شامل للثيم الفاتح: معالجة التباين والوضوح في الصفحات والنوافذ والجداول وصفحات دفتر الأستاذ، بتباين متوافق مع WCAG AA وطبقات أسطح متسقة.؛ - تبويبا إضافة مادة / مواد المخزن: أزرار ذهبية بحدود واضحة للنشط وغير النشط وتحجيم أفضل.؛ - تحصين نظام الثيم: حماية واجهة الألوان من الانهيار عند النداءات القديمة دون مفتاح ثيم صريح.",
-  "signature": "dqs+qpL5I4ZPFdTY7zDrZ9J3imU1+HbQmN+Qu+1uwhXG5dfvtKn8unmkQ1+pztCwFd3Q/KYEKlaWVI+uPstvAA=="
+  "message": "يوجد تحديث جديد للنظام (الإصدار 2.0.0)",
+  "changelog": "- قسم المطعم والكافيه المتكامل (POS، الصالة والطاولات، المطبخ KDS، التوصيل، QR Menu) مع عزل كامل عن المخزن وتحميل كسول\n- تحسين كشف حساب المندوب (جلب غير حاجب بالخلفية وتأخير ذكي للتاريخ)\n- تطوير واجهات الموظفين والسندات والعملاء\n- إضافة معيار ذهب عيار 21 وجلب سعر الغرام تلقائياً للزكاة وتنسيق الأرقام بدون أصفار زائدة",
+  "signature": "ODQQu35rldGaVGju06oQO7dfEx35MHnj5lgui+cXDMfMA/fzC0X41D3FSXiJBV7rMKUgxupKcXBGfB/B+ai1BQ=="
 }
