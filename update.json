@@ -1,10 +1,10 @@
 {
   "version": "2.0.0",
-  "url": "https://www.dropbox.com/scl/fi/nck2pwebxm5x85yp3xy6j/LiraUpdate-2.0.0.exe?rlkey=o4ywycezcziqej4se7xrhun3z&st=hnqfowrs&dl=1",
-  "hash": "b29122f01e3a0905a592dc4e8faeb4304b7974f76019081a19079d49a8f76c77",
-  "size": 66281975,
+  "url": "https://www.dropbox.com/scl/fi/nfr31ztots5lv8bk1mdjp/LiraUpdate-2.0.0.exe?rlkey=718kxnbhmu00ja5ve90xwj6au&st=avnsdtx9&dl=1",
+  "hash": "367a1a365a48d910537a20143463533761b606685cecb61d9308e774308d3a89",
+  "size": 66279532,
   "mandatory": false,
   "message": "يوجد تحديث جديد للنظام (الإصدار 2.0.0)",
   "changelog": "- قسم المطعم والكافيه المتكامل (POS، الصالة والطاولات، المطبخ KDS، التوصيل، QR Menu) مع عزل كامل عن المخزن وتحميل كسول\n- تحسين كشف حساب المندوب (جلب غير حاجب بالخلفية وتأخير ذكي للتاريخ)\n- تطوير واجهات الموظفين والسندات والعملاء\n- إضافة معيار ذهب عيار 21 وجلب سعر الغرام تلقائياً للزكاة وتنسيق الأرقام بدون أصفار زائدة",
-  "signature": "ODQQu35rldGaVGju06oQO7dfEx35MHnj5lgui+cXDMfMA/fzC0X41D3FSXiJBV7rMKUgxupKcXBGfB/B+ai1BQ=="
+  "signature": "Zcz8js7AN+7lMXJcXFa/mhEcYAFY6wSXa3PWpWdkWJu9Ky0PBe47CndfQl54G1dBCaZIZfzfemhVLXaJjDn5DQ=="
 }
