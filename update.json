@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "url": "https://www.dropbox.com/scl/fi/nfr31ztots5lv8bk1mdjp/LiraUpdate-2.0.0.exe?rlkey=718kxnbhmu00ja5ve90xwj6au&st=avnsdtx9&dl=1",
-  "hash": "367a1a365a48d910537a20143463533761b606685cecb61d9308e774308d3a89",
-  "size": 66279532,
+  "version": "2.0.1",
+  "url": "https://www.dropbox.com/scl/fi/im8usk8dqoeirzcuw9rk1/LiraUpdate-2.0.1.exe?rlkey=541ovn1yd8z3lc1a0y84y2lsk&st=0x9rkmwh&dl=1",
+  "hash": "54D049457ED3EA578CE69F34F56C522CF0807E0DE0264EC920619472131CEE45",
+  "size": 66366311,
   "mandatory": false,
-  "message": "يوجد تحديث جديد للنظام (الإصدار 2.0.0)",
-  "changelog": "- قسم المطعم والكافيه المتكامل (POS، الصالة والطاولات، المطبخ KDS، التوصيل، QR Menu) مع عزل كامل عن المخزن وتحميل كسول\n- تحسين كشف حساب المندوب (جلب غير حاجب بالخلفية وتأخير ذكي للتاريخ)\n- تطوير واجهات الموظفين والسندات والعملاء\n- إضافة معيار ذهب عيار 21 وجلب سعر الغرام تلقائياً للزكاة وتنسيق الأرقام بدون أصفار زائدة",
-  "signature": "Zcz8js7AN+7lMXJcXFa/mhEcYAFY6wSXa3PWpWdkWJu9Ky0PBe47CndfQl54G1dBCaZIZfzfemhVLXaJjDn5DQ=="
+  "message": "يوجد تحديث جديد للنظام (الإصدار 2.0.1)",
+  "changelog": "الإصدار 2.0.1 (2026-12-30):\n- ترقية الثيم الفاتح بالكامل إلى تصميم Enterprise Light عصري عالي التباين (#F4F6F9 / #FFFFFF / #0369A1)\n- إصلاح خطأ صلاحيات النسخ الاحتياطي (Access is denied 3201) على أجهزة Windows 10/11 النظيفة تلقائياً عبر InstanceDefaultBackupPath\n- إصلاح تباين زر «حفظ وتطبيق الاتصال» في معالج الاتصال بقاعدة البيانات\n- دعم ODBC 18 (-C) في المثبّت وسياسة DPI Floor لشاشات Windows 11 بنسبة 150%\n- تعديل عناوين كروت الشاشة الرئيسية (البقالة، المطعم و الكافية، دكتور)\n- إصلاح عدد معاملات SQL في مرتجعات الشراء وتحسين رسائل الخطأ العربية (safe_error)\n- تنظيف شامل للكود (حذف 327 استيراداً ميتاً وتبسيط 10 دوال عالية التعقيد)",
+  "signature": "e55fdARP7P8NjbbMipWzOssn5kexdFNL4w/s/WZGpGiCpy5YyW9ww+vVLOIIITgss8zQtrYk/6yvHm3rbdzsCg=="
 }
