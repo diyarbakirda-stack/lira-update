@@ -1,0 +1,10 @@
+{
+  "version": "2.0.2",
+  "url": "https://www.dropbox.com/scl/fi/jkwu4erhrhjbqonsmvq0x/LiraUpdate-2.0.2.exe?rlkey=epivpcru5m57o7tr4fmlej0l9&st=wkr7z8q3&dl=1",
+  "hash": "4518F30A09EA5BFEC86EAED355A8776A4A4887274A8ED4A4D92A85A8FE15ADDA",
+  "size": 66360287,
+  "mandatory": false,
+  "message": "يوجد تحديث جديد للنظام (الإصدار 2.0.2)",
+  "changelog": "الإصدار 2.0.2 (2026-12-31):\n- إصلاح خطأ النسخ الاحتياطي الكاذب «ملف النسخة الاحتياطية فارغ أو غير موجود بعد الحفظ» عند الحفظ في مجلد SQL Server المحمي (الاعتماد على RESTORE VERIFYONLY الفعلي)\n- تحويل رابط فحص التحديثات المدمج إلى raw.githubusercontent.com لوصول فوري للتحديثات دون تأخير GitHub Pages\n- يشمل جميع تحسينات 2.0.1 (الثيم الفاتح العصري، معالج الاتصال، ODBC 18 -C، DPI Floor، وتنظيف الكود)",
+  "signature": "HJ9IKRJO4TfoWPr/iPKSqfY3Cpy35XSIU63kyNOmlFclNNKsbb9z0bRSRbEAEHIogEhTspPJLdTauwtecCctAg=="
+}
